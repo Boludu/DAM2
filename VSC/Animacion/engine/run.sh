@@ -1,0 +1,4 @@
+#!/bin/sh
+cd "$(dirname "$0")"
+[ -d out ] || ./build.sh
+java -cp out main.SpriteAnimation

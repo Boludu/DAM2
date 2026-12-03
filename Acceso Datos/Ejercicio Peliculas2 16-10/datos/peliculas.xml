@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<peliculas>
+  <pelicula>
+    <numero>1</numero>
+    <titulo>Interstellar</titulo>
+    <director>Christopher Nolan</director>
+    <anio>2014</anio>
+    <genero>Ciencia ficción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>2</numero>
+    <titulo>El Padrino</titulo>
+    <director>Francis Ford Coppola</director>
+    <anio>1972</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>3</numero>
+    <titulo>Matrix</titulo>
+    <director>Lana Wachowski</director>
+    <anio>1999</anio>
+    <genero>Ciencia ficción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>4</numero>
+    <titulo>Parásitos</titulo>
+    <director>Bong Joon-ho</director>
+    <anio>2019</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>5</numero>
+    <titulo>Toy Story</titulo>
+    <director>John Lasseter</director>
+    <anio>1995</anio>
+    <genero>Animación</genero>
+  </pelicula>
+  <pelicula>
+    <numero>6</numero>
+    <titulo>Pulp Fiction</titulo>
+    <director>Quentin Tarantino</director>
+    <anio>1994</anio>
+    <genero>Crimen</genero>
+  </pelicula>
+  <pelicula>
+    <numero>7</numero>
+    <titulo>El señor de los anillos: El retorno del rey</titulo>
+    <director>Peter Jackson</director>
+    <anio>2003</anio>
+    <genero>Ciencia ficción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>8</numero>
+    <titulo>Origen</titulo>
+    <director>Christopher Nolan</director>
+    <anio>2010</anio>
+    <genero>Ciencia ficción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>9</numero>
+    <titulo>La lista de Schindler</titulo>
+    <director>Steven Spielberg</director>
+    <anio>1993</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>10</numero>
+    <titulo>El club de la lucha</titulo>
+    <director>David Fincher</director>
+    <anio>1999</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>11</numero>
+    <titulo>El viaje de Chihiro</titulo>
+    <director>Hayao Miyazaki</director>
+    <anio>2001</anio>
+    <genero>Animación</genero>
+  </pelicula>
+  <pelicula>
+    <numero>12</numero>
+    <titulo>Gladiator</titulo>
+    <director>Ridley Scott</director>
+    <anio>2000</anio>
+    <genero>Acción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>13</numero>
+    <titulo>Spirited Away</titulo>
+    <director>Hayao Miyazaki</director>
+    <anio>2001</anio>
+    <genero>Animación</genero>
+  </pelicula>
+  <pelicula>
+    <numero>14</numero>
+    <titulo>Cadena perpetua</titulo>
+    <director>Frank Darabont</director>
+    <anio>1994</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>15</numero>
+    <titulo>El resplandor</titulo>
+    <director>Stanley Kubrick</director>
+    <anio>1980</anio>
+    <genero>Terror</genero>
+  </pelicula>
+  <pelicula>
+    <numero>16</numero>
+    <titulo>La vida es bella</titulo>
+    <director>Roberto Benigni</director>
+    <anio>1997</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>17</numero>
+    <titulo>Blade Runner 2049</titulo>
+    <director>Denis Villeneuve</director>
+    <anio>2017</anio>
+    <genero>Ciencia ficción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>18</numero>
+    <titulo>El silencio de los corderos</titulo>
+    <director>Jonathan Demme</director>
+    <anio>1991</anio>
+    <genero>Crimen</genero>
+  </pelicula>
+  <pelicula>
+    <numero>19</numero>
+    <titulo>Coco</titulo>
+    <director>Lee Unkrich</director>
+    <anio>2017</anio>
+    <genero>Animación</genero>
+  </pelicula>
+  <pelicula>
+    <numero>20</numero>
+    <titulo>El caballero oscuro</titulo>
+    <director>Christopher Nolan</director>
+    <anio>2008</anio>
+    <genero>Acción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>21</numero>
+    <titulo>Pinocho de Guillermo del Toro</titulo>
+    <director>Guillermo del Toro</director>
+    <anio>2022</anio>
+    <genero>Animación</genero>
+  </pelicula>
+  <pelicula>
+    <numero>22</numero>
+    <titulo>Whiplash</titulo>
+    <director>Damien Chazelle</director>
+    <anio>2014</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>23</numero>
+    <titulo>WALL-E</titulo>
+    <director>Andrew Stanton</director>
+    <anio>2008</anio>
+    <genero>Animación</genero>
+  </pelicula>
+  <pelicula>
+    <numero>24</numero>
+    <titulo>Salvar al soldado Ryan</titulo>
+    <director>Steven Spielberg</director>
+    <anio>1998</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>25</numero>
+    <titulo>Psicosis</titulo>
+    <director>Alfred Hitchcock</director>
+    <anio>1960</anio>
+    <genero>Terror</genero>
+  </pelicula>
+  <pelicula>
+    <numero>26</numero>
+    <titulo>Uno de los nuestros</titulo>
+    <director>Martin Scorsese</director>
+    <anio>1990</anio>
+    <genero>Crimen</genero>
+  </pelicula>
+  <pelicula>
+    <numero>27</numero>
+    <titulo>Alien, el octavo pasajero</titulo>
+    <director>Ridley Scott</director>
+    <anio>1979</anio>
+    <genero>Ciencia ficción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>28</numero>
+    <titulo>El truco final (El prestigio)</titulo>
+    <director>Christopher Nolan</director>
+    <anio>2006</anio>
+    <genero>Misterio</genero>
+  </pelicula>
+  <pelicula>
+    <numero>29</numero>
+    <titulo>Delrevés (Inside Out)</titulo>
+    <director>Pete Docter</director>
+    <anio>2015</anio>
+    <genero>Animación</genero>
+  </pelicula>
+  <pelicula>
+    <numero>30</numero>
+    <titulo>La la land</titulo>
+    <director>Damien Chazelle</director>
+    <anio>2016</anio>
+    <genero>Romance</genero>
+  </pelicula>
+  <pelicula>
+    <numero>31</numero>
+    <titulo>Infiltrados</titulo>
+    <director>Martin Scorsese</director>
+    <anio>2006</anio>
+    <genero>Crimen</genero>
+  </pelicula>
+  <pelicula>
+    <numero>32</numero>
+    <titulo>Terminator 2: El juicio final</titulo>
+    <director>James Cameron</director>
+    <anio>1991</anio>
+    <genero>Acción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>33</numero>
+    <titulo>El gran hotel Budapest</titulo>
+    <director>Wes Anderson</director>
+    <anio>2014</anio>
+    <genero>Comedia</genero>
+  </pelicula>
+  <pelicula>
+    <numero>34</numero>
+    <titulo>Amélie</titulo>
+    <director>Jean-Pierre Jeunet</director>
+    <anio>2001</anio>
+    <genero>Comedia</genero>
+  </pelicula>
+  <pelicula>
+    <numero>35</numero>
+    <titulo>Dune</titulo>
+    <director>Denis Villeneuve</director>
+    <anio>2021</anio>
+    <genero>Ciencia ficción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>36</numero>
+    <titulo>Forrest Gump</titulo>
+    <director>Robert Zemeckis</director>
+    <anio>1994</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>37</numero>
+    <titulo>Se7en</titulo>
+    <director>David Fincher</director>
+    <anio>1995</anio>
+    <genero>Crimen</genero>
+  </pelicula>
+  <pelicula>
+    <numero>38</numero>
+    <titulo>Jurassic Park</titulo>
+    <director>Steven Spielberg</director>
+    <anio>1993</anio>
+    <genero>Aventura</genero>
+  </pelicula>
+  <pelicula>
+    <numero>39</numero>
+    <titulo>Titanic</titulo>
+    <director>James Cameron</director>
+    <anio>1997</anio>
+    <genero>Romance</genero>
+  </pelicula>
+  <pelicula>
+    <numero>40</numero>
+    <titulo>El profesional (Léon)</titulo>
+    <director>Luc Besson</director>
+    <anio>1994</anio>
+    <genero>Acción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>41</numero>
+    <titulo>Regreso al futuro</titulo>
+    <director>Robert Zemeckis</director>
+    <anio>1985</anio>
+    <genero>Ciencia ficción</genero>
+  </pelicula>
+  <pelicula>
+    <numero>42</numero>
+    <titulo>La naranja mecánica</titulo>
+    <director>Stanley Kubrick</director>
+    <anio>1971</anio>
+    <genero>Drama</genero>
+  </pelicula>
+  <pelicula>
+    <numero>43</numero>
+    <titulo>Coraline</titulo>
+    <director>Henry Selick</director>
+    <anio>2009</anio>
+    <genero>Animación</genero>
+  </pelicula>
+  <pelicula>
+    <numero>44</numero>
+    <titulo>Hereditary</titulo>
+    <director>Ari Aster</director>
+    <anio>2018</anio>
+    <genero>Terror</genero>
+  </pelicula>
+  <pelicula>
+    <numero>46</numero>
+    <titulo>goku</titulo>
+    <director>goku</director>
+    <anio>2026</anio>
+    <genero>goku</genero>
+  </pelicula>
+  <pelicula>
+    <numero>47</numero>
+    <titulo>pepe</titulo>
+    <director>pepe</director>
+    <anio>2026</anio>
+    <genero>pepe</genero>
+  </pelicula>
+</peliculas>

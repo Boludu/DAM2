@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Programación\\DAM2\\lib\\jdom2-2.0.6.1.jar",
+        "c:\\Programación\\DAM2\\lib\\jackson-databind-2.23.0.jar",
+        "c:\\Programación\\DAM2\\lib\\jackson-core-2.23.0.jar"
+    ]
+}
