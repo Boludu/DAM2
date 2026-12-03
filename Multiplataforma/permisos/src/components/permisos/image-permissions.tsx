@@ -13,7 +13,11 @@ import * as ImagePicker from 'expo-image-picker';
 import { Colors, Spacing } from '@/constants/theme';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 
-export function ImagePermissions() {
+type ImagePermissionsProps = {
+  onImageSelected: (image: ImagePicker.ImagePickerAsset) => void;
+};
+
+export function ImagePermissions({ onImageSelected }: ImagePermissionsProps) {
   const [imatge, setImatge] = useState<ImagePicker.ImagePickerAsset | null>(null);
   const [carregant, setCarregant] = useState(false);
   const scheme = useColorScheme();
@@ -35,6 +39,7 @@ export function ImagePermissions() {
 
       if (!resultat.canceled && resultat.assets[0]) {
         setImatge(resultat.assets[0]);
+        onImageSelected(resultat.assets[0]);
       }
     } catch (error) {
       Alert.alert('Error de galeria', getErrorMessage(error));
@@ -55,6 +60,7 @@ export function ImagePermissions() {
       const resultat = await ImagePicker.launchCameraAsync({ quality: 0.8 });
       if (!resultat.canceled && resultat.assets[0]) {
         setImatge(resultat.assets[0]);
+        onImageSelected(resultat.assets[0]);
       }
     } catch (error) {
       Alert.alert('Error de càmera', getErrorMessage(error));

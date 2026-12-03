@@ -2,11 +2,16 @@ import { ScrollView, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { ImagePermissions } from '@/components/permisos/image-permissions';
+import { ImageProcessing } from '@/components/permisos/image-processing';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
+import * as ImagePicker from 'expo-image-picker';
+import { useState } from 'react';
 
 export default function HomeScreen() {
+  const [original, setOriginal] = useState<ImagePicker.ImagePickerAsset | null>(null);
+
   return (
     <ThemedView style={styles.container}>
       <SafeAreaView style={styles.safeArea}>
@@ -17,7 +22,8 @@ export default function HomeScreen() {
           <ThemedText themeColor="textSecondary" style={styles.intro}>
             Demostració dels permisos de fotos i càmera.
           </ThemedText>
-          <ImagePermissions />
+          <ImagePermissions onImageSelected={setOriginal} />
+          {original && <ImageProcessing key={original.uri} original={original} />}
         </ScrollView>
       </SafeAreaView>
     </ThemedView>
