@@ -3,6 +3,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { ImagePermissions } from '@/components/permisos/image-permissions';
 import { ImageProcessing } from '@/components/permisos/image-processing';
+import { AudioPermissions } from '@/components/permisos/audio-permissions';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
@@ -24,6 +25,7 @@ export default function HomeScreen() {
           </ThemedText>
           <ImagePermissions onImageSelected={setOriginal} />
           {original && <ImageProcessing key={original.uri} original={original} />}
+          <AudioPermissions />
         </ScrollView>
       </SafeAreaView>
     </ThemedView>
