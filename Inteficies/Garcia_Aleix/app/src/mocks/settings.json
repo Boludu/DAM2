@@ -1,0 +1,11 @@
+{
+  "errors": {
+    "E1": false,
+    "E2": false,
+    "E3": false,
+    "E12": false
+  },
+  "onboardingTimeLimitMinutes": 1,
+  "clubStartsWithUsers": false,
+  "saveUserFails": false
+}

@@ -1,0 +1,10 @@
+- Guard de Story 01 en `DashboardPage` (no en un `_layout`): mismo comportamiento que tenía `ComingSoonPage`.
+- Los usuarios viven en el módulo `services/api` (como el estado de Story 01), no en un Provider. `S2` y `S4` se refrescan con `useFocusEffect`; `S2` manda a `S4` si ya hay usuarios (ej.: swipe atrás tras guardar).
+- Tras guardar: `router.replace` a `/story-2/users/list?added=1`. El banner "User added." lee el parámetro.
+- Cancel y la flecha de S3 usan `router.back()` (si no hay historial, van a S1b). El resto de flechas tienen destino fijo.
+- E3 también lo comprueba el servidor (`DUPLICATE_EMAIL`), por si cambia la lista entre cargar la página y guardar.
+- Foco (regla 7 de AGENTS): el foco pasa al primer campo de texto con error. Rol y grupo son opciones (no campos de texto) y no reciben foco; sus errores se leen con el lector de pantalla por ser texto bajo el campo. Desviación pendiente de mejorar.
+- `users.json` lleva un campo `id` (no estaba en la lista de la historia), necesario para `/story-2/users/[id]`.
+- Settings: las claves nuevas son `clubStartsWithUsers` y `saveUserFails` en la raíz, no en `errors`, para no chocar con los IDs de Story 01.
+- Componentes añadidos: `SelectOption`, `BackButton`, `TopBar`, `SelectOptionGroup`, `DashboardTile`, `DetailItem`, `TileGrid`, `ItemList`. Editados sin romper nada: `ListItem` (`trailing`), `PageLayout` (`topBar`), `api/index.ts` (tipo `ApiErrorCode` ampliado y funciones nuevas).
+- Se eliminan `app/app/story-2.tsx` y `ComingSoonPage.tsx` (ya no se usan).

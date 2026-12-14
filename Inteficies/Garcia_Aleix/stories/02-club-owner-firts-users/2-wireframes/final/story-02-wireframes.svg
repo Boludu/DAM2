@@ -1,0 +1,488 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4040" height="2424" viewBox="0 0 4040 2424" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ab" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 z" fill="#1f5fd6"/></marker><marker id="ar" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 z" fill="#d62828"/></marker><filter id="shadow" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter></defs>
+<rect width="4040" height="2424" fill="#fff"/>
+<text x="60.0" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#222" text-anchor="start">As a club owner, I want to add my first user(s)</text>
+<line x1="60.0" y1="120.0" x2="104.0" y2="120.0" stroke="#1f5fd6" stroke-width="2" marker-end="url(#ab)"/>
+<text x="114.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333" text-anchor="start">= navigation  ·</text>
+<line x1="230.0" y1="120.0" x2="274.0" y2="120.0" stroke="#d62828" stroke-width="2" marker-end="url(#ar)"/>
+<text x="284.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#d62828" text-anchor="start">and text = error</text>
+<text x="410.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333" text-anchor="start">·</text>
+<polyline points="432.3,113.0 426,120 432.3,127.0" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="444.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333" text-anchor="start">(top left) = back to the previous screen</text>
+<text x="60.0" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">S1 Dashboard (S6 of Story 01)</text>
+<rect x="60.0" y="240.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="100.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="193.0" y="251" width="124" height="34" rx="17" fill="#333"/>
+<rect x="356" y="266" width="4" height="5" fill="#888"/>
+<rect x="362" y="263" width="4" height="8" fill="#888"/>
+<rect x="368" y="260" width="4" height="11" fill="#888"/>
+<rect x="380.0" y="260.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="383" y="263" width="16" height="6" fill="#888"/>
+<rect x="188.0" y="1068" width="134" height="5" rx="2.5" fill="#333"/>
+<text x="76.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Your club is ready</text>
+<rect x="76.0" y="410.0" width="171.0" height="171.0" rx="8" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="133.5" y="450.0" width="56.0" height="56.0" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<line x1="133.5" y1="450.0" x2="189.5" y2="506.0" stroke="#888" stroke-width="1.5"/>
+<line x1="189.5" y1="450.0" x2="133.5" y2="506.0" stroke="#888" stroke-width="1.5"/>
+<text x="161.5" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Calendar</text>
+<rect x="263.0" y="410.0" width="171.0" height="171.0" rx="8" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="320.5" y="450.0" width="56.0" height="56.0" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<line x1="320.5" y1="450.0" x2="376.5" y2="506.0" stroke="#888" stroke-width="1.5"/>
+<line x1="376.5" y1="450.0" x2="320.5" y2="506.0" stroke="#888" stroke-width="1.5"/>
+<text x="348.5" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Users</text>
+<rect x="76.0" y="597.0" width="171.0" height="171.0" rx="8" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="133.5" y="637.0" width="56.0" height="56.0" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<line x1="133.5" y1="637.0" x2="189.5" y2="693.0" stroke="#888" stroke-width="1.5"/>
+<line x1="189.5" y1="637.0" x2="133.5" y2="693.0" stroke="#888" stroke-width="1.5"/>
+<text x="161.5" y="727.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">About the club</text>
+<rect x="263.0" y="597.0" width="171.0" height="171.0" rx="8" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="320.5" y="637.0" width="56.0" height="56.0" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<line x1="320.5" y1="637.0" x2="376.5" y2="693.0" stroke="#888" stroke-width="1.5"/>
+<line x1="376.5" y1="637.0" x2="320.5" y2="693.0" stroke="#888" stroke-width="1.5"/>
+<text x="348.5" y="727.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Other</text>
+<text x="710.0" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">S1b Users section</text>
+<rect x="710.0" y="240.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="750.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="843.0" y="251" width="124" height="34" rx="17" fill="#333"/>
+<rect x="1006" y="266" width="4" height="5" fill="#888"/>
+<rect x="1012" y="263" width="4" height="8" fill="#888"/>
+<rect x="1018" y="260" width="4" height="11" fill="#888"/>
+<rect x="1030.0" y="260.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="1033" y="263" width="16" height="6" fill="#888"/>
+<rect x="838.0" y="1068" width="134" height="5" rx="2.5" fill="#333"/>
+<polyline points="741.0,306.0 732,316 741.0,326.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="726.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Users</text>
+<rect x="726.0" y="982.0" width="358.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="905.0" y="1012.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Add your first users</text>
+<text x="1360.0" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">S2 Users, empty list</text>
+<rect x="1360.0" y="240.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1400.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="1493.0" y="251" width="124" height="34" rx="17" fill="#333"/>
+<rect x="1656" y="266" width="4" height="5" fill="#888"/>
+<rect x="1662" y="263" width="4" height="8" fill="#888"/>
+<rect x="1668" y="260" width="4" height="11" fill="#888"/>
+<rect x="1680.0" y="260.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="1683" y="263" width="16" height="6" fill="#888"/>
+<rect x="1488.0" y="1068" width="134" height="5" rx="2.5" fill="#333"/>
+<polyline points="1391.0,306.0 1382,316 1391.0,326.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1376.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Users</text>
+<text x="1555.0" y="660.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#666" text-anchor="middle">No users yet</text>
+<rect x="1376.0" y="982.0" width="358.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="1555.0" y="1012.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Add your first user</text>
+<text x="2010.0" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">S3 Add user</text>
+<rect x="2010.0" y="240.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="2050.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="2143.0" y="251" width="124" height="34" rx="17" fill="#333"/>
+<rect x="2306" y="266" width="4" height="5" fill="#888"/>
+<rect x="2312" y="263" width="4" height="8" fill="#888"/>
+<rect x="2318" y="260" width="4" height="11" fill="#888"/>
+<rect x="2330.0" y="260.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2333" y="263" width="16" height="6" fill="#888"/>
+<rect x="2138.0" y="1068" width="134" height="5" rx="2.5" fill="#333"/>
+<polyline points="2041.0,306.0 2032,316 2041.0,326.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2026.0" y="378.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Add user</text>
+<text x="2026.0" y="416.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">First name</text>
+<rect x="2026.0" y="424.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2038.0" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Laura</text>
+<text x="2026.0" y="498.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Last name</text>
+<rect x="2026.0" y="506.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2038.0" y="536.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Martin</text>
+<text x="2026.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Email</text>
+<rect x="2026.0" y="588.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2038.0" y="618.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">laura.martin@example.com</text>
+<text x="2026.0" y="662.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Role</text>
+<rect x="2026.0" y="670.0" width="173.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<circle cx="2048.0" cy="694" r="9" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2066.0" y="700.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Athlete</text>
+<rect x="2211.0" y="670.0" width="173.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<circle cx="2233.0" cy="694" r="9" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<circle cx="2233.0" cy="694" r="5" fill="#555"/>
+<text x="2251.0" y="700.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Coach</text>
+<text x="2026.0" y="748.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Group</text>
+<text x="2026.0" y="768.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Athlete: one group. Coach: one or more groups.</text>
+<rect x="2026.0" y="778" width="83.5" height="44" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2035.0" y="793" width="14" height="14" rx="2" fill="#555" stroke="#888" stroke-width="1.5"/>
+<polyline points="2038.0,800 2041.0,803 2046.0,796" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="2054.0" y="805.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Sprint</text>
+<rect x="2117.5" y="778" width="83.5" height="44" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2126.5" y="793" width="14" height="14" rx="2" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2145.5" y="805.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Distance</text>
+<rect x="2209.0" y="778" width="83.5" height="44" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2218.0" y="793" width="14" height="14" rx="2" fill="#555" stroke="#888" stroke-width="1.5"/>
+<polyline points="2221.0,800 2224.0,803 2229.0,796" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="2237.0" y="805.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Jumps</text>
+<rect x="2300.5" y="778" width="83.5" height="44" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2309.5" y="793" width="14" height="14" rx="2" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2328.5" y="805.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Throws</text>
+<rect x="2026.0" y="982.0" width="171.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="2111.5" y="1012.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Cancel</text>
+<rect x="2213.0" y="982.0" width="171.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="2298.5" y="1012.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Save user</text>
+<text x="2660.0" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">S4 Users, with users</text>
+<rect x="2660.0" y="240.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="2700.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="2793.0" y="251" width="124" height="34" rx="17" fill="#333"/>
+<rect x="2956" y="266" width="4" height="5" fill="#888"/>
+<rect x="2962" y="263" width="4" height="8" fill="#888"/>
+<rect x="2968" y="260" width="4" height="11" fill="#888"/>
+<rect x="2980.0" y="260.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2983" y="263" width="16" height="6" fill="#888"/>
+<rect x="2788.0" y="1068" width="134" height="5" rx="2.5" fill="#333"/>
+<polyline points="2691.0,306.0 2682,316 2691.0,326.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="2676.0" y="338.0" width="358.0" height="44.0" rx="6" fill="#eee" stroke="#888" stroke-width="1.5"/>
+<text x="2690.0" y="366.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">User added.</text>
+<text x="2676.0" y="426.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Users</text>
+<line x1="2676.0" y1="445.0" x2="3034.0" y2="445.0" stroke="#ddd" stroke-width="1"/>
+<text x="2676.0" y="473.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Marc Soler</text>
+<rect x="2778.0" y="458.0" width="50.0" height="20.0" rx="4" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="2785.0" y="473.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="start">Coach</text>
+<text x="2676.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#666" text-anchor="start">marc.soler@example.com</text>
+<text x="3028.0" y="487.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="end">&gt;</text>
+<line x1="2676.0" y1="517.0" x2="3034.0" y2="517.0" stroke="#ddd" stroke-width="1"/>
+<text x="2676.0" y="545.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Anna Vidal</text>
+<rect x="2778.0" y="530.0" width="64.4" height="20.0" rx="4" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="2785.0" y="545.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="start">Athlete</text>
+<text x="2676.0" y="569.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#666" text-anchor="start">anna.vidal@example.com</text>
+<text x="3028.0" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="end">&gt;</text>
+<line x1="2676.0" y1="589.0" x2="3034.0" y2="589.0" stroke="#ddd" stroke-width="1"/>
+<text x="2676.0" y="617.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Jordi Pons</text>
+<rect x="2778.0" y="602.0" width="64.4" height="20.0" rx="4" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="2785.0" y="617.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="start">Athlete</text>
+<text x="2676.0" y="641.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#666" text-anchor="start">jordi.pons@example.com</text>
+<text x="3028.0" y="631.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="end">&gt;</text>
+<line x1="2676.0" y1="661.0" x2="3034.0" y2="661.0" stroke="#ddd" stroke-width="1"/>
+<text x="2676.0" y="689.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Marta Roig</text>
+<rect x="2778.0" y="674.0" width="50.0" height="20.0" rx="4" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="2785.0" y="689.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="start">Coach</text>
+<text x="2676.0" y="713.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#666" text-anchor="start">marta.roig@example.com</text>
+<text x="3028.0" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="end">&gt;</text>
+<line x1="2676.0" y1="733.0" x2="3034.0" y2="733.0" stroke="#ddd" stroke-width="1"/>
+<text x="2676.0" y="761.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Pau Ferrer</text>
+<rect x="2778.0" y="746.0" width="64.4" height="20.0" rx="4" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="2785.0" y="761.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="start">Athlete</text>
+<text x="2676.0" y="785.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#666" text-anchor="start">pau.ferrer@example.com</text>
+<text x="3028.0" y="775.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="end">&gt;</text>
+<line x1="2676.0" y1="805.0" x2="3034.0" y2="805.0" stroke="#ddd" stroke-width="1"/>
+<text x="2676.0" y="833.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Laura Martin</text>
+<rect x="2796.4" y="818.0" width="50.0" height="20.0" rx="4" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="2803.4" y="833.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#555" text-anchor="start">Coach</text>
+<text x="2676.0" y="857.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#666" text-anchor="start">laura.martin@example.com</text>
+<text x="3028.0" y="847.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="end">&gt;</text>
+<line x1="2676.0" y1="877.0" x2="3034.0" y2="877.0" stroke="#ddd" stroke-width="1"/>
+<rect x="2676.0" y="982.0" width="358.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="2855.0" y="1012.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Add user</text>
+<text x="3310.0" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">S5 User detail</text>
+<rect x="3310.0" y="240.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="3350.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="3443.0" y="251" width="124" height="34" rx="17" fill="#333"/>
+<rect x="3606" y="266" width="4" height="5" fill="#888"/>
+<rect x="3612" y="263" width="4" height="8" fill="#888"/>
+<rect x="3618" y="260" width="4" height="11" fill="#888"/>
+<rect x="3630.0" y="260.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="3633" y="263" width="16" height="6" fill="#888"/>
+<rect x="3438.0" y="1068" width="134" height="5" rx="2.5" fill="#333"/>
+<polyline points="3341.0,306.0 3332,316 3341.0,326.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="3326.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Marc Soler</text>
+<text x="3326.0" y="420.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Email</text>
+<text x="3326.0" y="446.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">marc.soler@example.com</text>
+<line x1="3326.0" y1="464.0" x2="3684.0" y2="464.0" stroke="#ddd" stroke-width="1"/>
+<text x="3326.0" y="494.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Role</text>
+<text x="3326.0" y="520.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Coach</text>
+<line x1="3326.0" y1="538.0" x2="3684.0" y2="538.0" stroke="#ddd" stroke-width="1"/>
+<text x="3326.0" y="568.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Groups</text>
+<text x="3326.0" y="594.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Sprint, Distance</text>
+<line x1="3326.0" y1="612.0" x2="3684.0" y2="612.0" stroke="#ddd" stroke-width="1"/>
+<text x="3326.0" y="642.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Date added</text>
+<text x="3326.0" y="668.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">2 December 2026</text>
+<line x1="3326.0" y1="686.0" x2="3684.0" y2="686.0" stroke="#ddd" stroke-width="1"/>
+<rect x="3326.0" y="982.0" width="358.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="3505.0" y="1012.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Back to users</text>
+<text x="1360.0" y="1504.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">E1, E2, E4 Add user (S3)</text>
+<rect x="1360.0" y="1520.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1400.0" y="1553.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="1493.0" y="1531" width="124" height="34" rx="17" fill="#333"/>
+<rect x="1656" y="1546" width="4" height="5" fill="#888"/>
+<rect x="1662" y="1543" width="4" height="8" fill="#888"/>
+<rect x="1668" y="1540" width="4" height="11" fill="#888"/>
+<rect x="1680.0" y="1540.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="1683" y="1543" width="16" height="6" fill="#888"/>
+<rect x="1488.0" y="2348" width="134" height="5" rx="2.5" fill="#333"/>
+<polyline points="1391.0,1586.0 1382,1596 1391.0,1606.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1376.0" y="1658.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Add user</text>
+<text x="1376.0" y="1696.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">First name</text>
+<rect x="1376.0" y="1704.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<text x="1376.0" y="1770.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#d62828" text-anchor="start">Enter a first name.</text>
+<text x="1376.0" y="1802.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Last name</text>
+<rect x="1376.0" y="1810.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<text x="1376.0" y="1876.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#d62828" text-anchor="start">Enter a last name.</text>
+<text x="1376.0" y="1908.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Email</text>
+<rect x="1376.0" y="1916.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<text x="1388.0" y="1946.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">laura.example.com</text>
+<text x="1376.0" y="1982.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#d62828" text-anchor="start">Enter a valid email address.</text>
+<text x="1376.0" y="2014.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Role</text>
+<rect x="1376.0" y="2022.0" width="173.0" height="48.0" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<circle cx="1398.0" cy="2046" r="9" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="1416.0" y="2052.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Athlete</text>
+<rect x="1561.0" y="2022.0" width="173.0" height="48.0" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<circle cx="1583.0" cy="2046" r="9" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="1601.0" y="2052.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Coach</text>
+<text x="1376.0" y="2088.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#d62828" text-anchor="start">Choose a role.</text>
+<text x="1376.0" y="2124.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#aaa" text-anchor="start">Group</text>
+<text x="1376.0" y="2144.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Athlete: one group. Coach: one or more groups.</text>
+<rect x="1376.0" y="2154" width="83.5" height="44" rx="6" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="1392.0" cy="2176" r="7" fill="#fff" stroke="#bbb" stroke-width="1.5"/>
+<text x="1404.0" y="2181.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#aaa" text-anchor="start">Sprint</text>
+<rect x="1467.5" y="2154" width="83.5" height="44" rx="6" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="1483.5" cy="2176" r="7" fill="#fff" stroke="#bbb" stroke-width="1.5"/>
+<text x="1495.5" y="2181.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#aaa" text-anchor="start">Distance</text>
+<rect x="1559.0" y="2154" width="83.5" height="44" rx="6" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="1575.0" cy="2176" r="7" fill="#fff" stroke="#bbb" stroke-width="1.5"/>
+<text x="1587.0" y="2181.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#aaa" text-anchor="start">Jumps</text>
+<rect x="1650.5" y="2154" width="83.5" height="44" rx="6" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="1666.5" cy="2176" r="7" fill="#fff" stroke="#bbb" stroke-width="1.5"/>
+<text x="1678.5" y="2181.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#aaa" text-anchor="start">Throws</text>
+<rect x="1376.0" y="2262.0" width="171.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="1461.5" y="2292.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Cancel</text>
+<rect x="1563.0" y="2262.0" width="171.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="1648.5" y="2292.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Save user</text>
+<text x="2010.0" y="1504.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">E3, E7 Add user (S3)</text>
+<rect x="2010.0" y="1520.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="2050.0" y="1553.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="2143.0" y="1531" width="124" height="34" rx="17" fill="#333"/>
+<rect x="2306" y="1546" width="4" height="5" fill="#888"/>
+<rect x="2312" y="1543" width="4" height="8" fill="#888"/>
+<rect x="2318" y="1540" width="4" height="11" fill="#888"/>
+<rect x="2330.0" y="1540.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2333" y="1543" width="16" height="6" fill="#888"/>
+<rect x="2138.0" y="2348" width="134" height="5" rx="2.5" fill="#333"/>
+<polyline points="2041.0,1586.0 2032,1596 2041.0,1606.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2026.0" y="1658.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Add user</text>
+<text x="2026.0" y="1696.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">First name</text>
+<rect x="2026.0" y="1704.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2038.0" y="1734.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Laura</text>
+<text x="2026.0" y="1778.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Last name</text>
+<rect x="2026.0" y="1786.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2038.0" y="1816.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Martin</text>
+<text x="2026.0" y="1860.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Email</text>
+<rect x="2026.0" y="1868.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<text x="2038.0" y="1898.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">MARC.SOLER@EXAMPLE.COM</text>
+<text x="2026.0" y="1934.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#d62828" text-anchor="start">A user with this email already exists in your club.</text>
+<text x="2026.0" y="1966.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Role</text>
+<rect x="2026.0" y="1974.0" width="173.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<circle cx="2048.0" cy="1998" r="9" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<circle cx="2048.0" cy="1998" r="5" fill="#555"/>
+<text x="2066.0" y="2004.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Athlete</text>
+<rect x="2211.0" y="1974.0" width="173.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<circle cx="2233.0" cy="1998" r="9" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2251.0" y="2004.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Coach</text>
+<text x="2026.0" y="2052.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Group</text>
+<text x="2026.0" y="2072.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Athlete: one group. Coach: one or more groups.</text>
+<rect x="2026.0" y="2082" width="83.5" height="44" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<circle cx="2042.0" cy="2104" r="7" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2054.0" y="2109.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Sprint</text>
+<rect x="2117.5" y="2082" width="83.5" height="44" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<circle cx="2133.5" cy="2104" r="7" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2145.5" y="2109.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Distance</text>
+<rect x="2209.0" y="2082" width="83.5" height="44" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<circle cx="2225.0" cy="2104" r="7" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2237.0" y="2109.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Jumps</text>
+<rect x="2300.5" y="2082" width="83.5" height="44" rx="6" fill="#fff" stroke="#d62828" stroke-width="1.5"/>
+<circle cx="2316.5" cy="2104" r="7" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2328.5" y="2109.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Throws</text>
+<text x="2026.0" y="2144.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#d62828" text-anchor="start">Choose a group.</text>
+<rect x="2026.0" y="2262.0" width="171.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="2111.5" y="2292.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Cancel</text>
+<rect x="2213.0" y="2262.0" width="171.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="2298.5" y="2292.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Save user</text>
+<text x="2660.0" y="1504.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">E5 Add user (S3)</text>
+<rect x="2660.0" y="1520.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="2700.0" y="1553.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="2793.0" y="1531" width="124" height="34" rx="17" fill="#333"/>
+<rect x="2956" y="1546" width="4" height="5" fill="#888"/>
+<rect x="2962" y="1543" width="4" height="8" fill="#888"/>
+<rect x="2968" y="1540" width="4" height="11" fill="#888"/>
+<rect x="2980.0" y="1540.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2983" y="1543" width="16" height="6" fill="#888"/>
+<rect x="2788.0" y="2348" width="134" height="5" rx="2.5" fill="#333"/>
+<polyline points="2691.0,1586.0 2682,1596 2691.0,1606.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="2676.0" y="1620.0" width="358.0" height="104.0" rx="6" fill="#fff" stroke="#d62828" stroke-width="2"/>
+<text x="2690.0" y="1650.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#d62828" text-anchor="start">We could not save the user. Try again.</text>
+<rect x="2690.0" y="1664.0" width="130.0" height="44.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="2755.0" y="1692.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Try again</text>
+<text x="2676.0" y="1774.0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Add user</text>
+<text x="2676.0" y="1812.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">First name</text>
+<rect x="2676.0" y="1820.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2688.0" y="1850.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Laura</text>
+<text x="2676.0" y="1894.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Last name</text>
+<rect x="2676.0" y="1902.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2688.0" y="1932.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Martin</text>
+<text x="2676.0" y="1976.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Email</text>
+<rect x="2676.0" y="1984.0" width="358.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2688.0" y="2014.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">laura.martin@example.com</text>
+<text x="2676.0" y="2058.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Role</text>
+<rect x="2676.0" y="2066.0" width="173.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<circle cx="2698.0" cy="2090" r="9" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2716.0" y="2096.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Athlete</text>
+<rect x="2861.0" y="2066.0" width="173.0" height="48.0" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<circle cx="2883.0" cy="2090" r="9" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<circle cx="2883.0" cy="2090" r="5" fill="#555"/>
+<text x="2901.0" y="2096.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#333" text-anchor="start">Coach</text>
+<text x="2676.0" y="2144.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="start">Group</text>
+<text x="2676.0" y="2164.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Athlete: one group. Coach: one or more groups.</text>
+<rect x="2676.0" y="2174" width="83.5" height="44" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2685.0" y="2189" width="14" height="14" rx="2" fill="#555" stroke="#888" stroke-width="1.5"/>
+<polyline points="2688.0,2196 2691.0,2199 2696.0,2192" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="2704.0" y="2201.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Sprint</text>
+<rect x="2767.5" y="2174" width="83.5" height="44" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2776.5" y="2189" width="14" height="14" rx="2" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2795.5" y="2201.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Distance</text>
+<rect x="2859.0" y="2174" width="83.5" height="44" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2868.0" y="2189" width="14" height="14" rx="2" fill="#555" stroke="#888" stroke-width="1.5"/>
+<polyline points="2871.0,2196 2874.0,2199 2879.0,2192" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="2887.0" y="2201.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Jumps</text>
+<rect x="2950.5" y="2174" width="83.5" height="44" rx="6" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="2959.5" y="2189" width="14" height="14" rx="2" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="2978.5" y="2201.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Throws</text>
+<rect x="2676.0" y="2262.0" width="171.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="2761.5" y="2292.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Cancel</text>
+<rect x="2863.0" y="2262.0" width="171.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="2948.5" y="2292.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Save user</text>
+<text x="3310.0" y="1504.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="start">E6 User detail (S5)</text>
+<rect x="3310.0" y="1520.0" width="390.0" height="844.0" rx="48" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="3350.0" y="1553.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#333" text-anchor="start">9:41</text>
+<rect x="3443.0" y="1531" width="124" height="34" rx="17" fill="#333"/>
+<rect x="3606" y="1546" width="4" height="5" fill="#888"/>
+<rect x="3612" y="1543" width="4" height="8" fill="#888"/>
+<rect x="3618" y="1540" width="4" height="11" fill="#888"/>
+<rect x="3630.0" y="1540.0" width="26.0" height="12.0" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="3633" y="1543" width="16" height="6" fill="#888"/>
+<rect x="3438.0" y="2348" width="134" height="5" rx="2.5" fill="#333"/>
+<polyline points="3341.0,1586.0 3332,1596 3341.0,1606.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="3505.0" y="1940.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#222" text-anchor="middle">This user could not be found</text>
+<rect x="3326.0" y="2262.0" width="358.0" height="48.0" rx="6" fill="#d4d4d4" stroke="#8c8c8c" stroke-width="1.5"/>
+<text x="3505.0" y="2292.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">Back to users</text>
+<line x1="434.0" y1="495.5" x2="710.0" y2="495.5" stroke="#1f5fd6" stroke-width="2" marker-end="url(#ab)"/>
+<text x="460.0" y="485.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#1f5fd6" text-anchor="start">Users</text>
+<line x1="1084.0" y1="1006.0" x2="1360.0" y2="1006.0" stroke="#1f5fd6" stroke-width="2" marker-end="url(#ab)"/>
+<text x="1110.0" y="994.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#1f5fd6" text-anchor="start">Add your first users</text>
+<line x1="1734.0" y1="994.0" x2="2010.0" y2="994.0" stroke="#1f5fd6" stroke-width="2" marker-end="url(#ab)"/>
+<text x="1760.0" y="984.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#1f5fd6" text-anchor="start">Add your first user</text>
+<line x1="2026.0" y1="1018.0" x2="1750.0" y2="1018.0" stroke="#1f5fd6" stroke-width="2" marker-end="url(#ab)"/>
+<text x="1760.0" y="1044.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#1f5fd6" text-anchor="start">Cancel: back to the previous</text>
+<text x="1760.0" y="1063.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#1f5fd6" text-anchor="start">list (S2, or S4)</text>
+<line x1="2384.0" y1="994.0" x2="2660.0" y2="994.0" stroke="#1f5fd6" stroke-width="2" marker-end="url(#ab)"/>
+<text x="2410.0" y="984.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#1f5fd6" text-anchor="start">Save user (valid data)</text>
+<line x1="2676.0" y1="1018.0" x2="2400.0" y2="1018.0" stroke="#1f5fd6" stroke-width="2" marker-end="url(#ab)"/>
+<text x="2410.0" y="1044.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#1f5fd6" text-anchor="start">Add user</text>
+<line x1="3034.0" y1="481.0" x2="3310.0" y2="481.0" stroke="#1f5fd6" stroke-width="2" marker-end="url(#ab)"/>
+<text x="3060.0" y="471.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#1f5fd6" text-anchor="start">Click a user</text>
+<line x1="3326.0" y1="1006.0" x2="3050.0" y2="580.0" stroke="#1f5fd6" stroke-width="2" marker-end="url(#ab)"/>
+<text x="3232.4" y="880.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#1f5fd6" text-anchor="end">Back to users</text>
+<line x1="2340.0" y1="1030.0" x2="1690.0" y2="1520.0" stroke="#d62828" stroke-width="2" marker-end="url(#ar)"/>
+<text x="2188.0" y="1134.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#d62828" text-anchor="end">Save user: empty or invalid fields</text>
+<line x1="2340.0" y1="1030.0" x2="2340.0" y2="1520.0" stroke="#d62828" stroke-width="2" marker-end="url(#ar)"/>
+<text x="2350.0" y="1430.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#d62828" text-anchor="start">Save user: email already</text>
+<text x="2350.0" y="1449.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#d62828" text-anchor="start">used, or no group chosen</text>
+<line x1="2340.0" y1="1030.0" x2="2990.0" y2="1520.0" stroke="#d62828" stroke-width="2" marker-end="url(#ar)"/>
+<text x="2531.8" y="1164.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#d62828" text-anchor="start">Save user: saving fails</text>
+<line x1="3034.0" y1="697.0" x2="3310.0" y2="1620.0" stroke="#d62828" stroke-width="2" marker-end="url(#ar)"/>
+<text x="3058.0" y="1480.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#d62828" text-anchor="start">User does not exist</text>
+<g transform="rotate(-1.5 580.0 729.0)">
+<rect x="465" y="660" width="230" height="138" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="477.0" y="686.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Dashboard of Story 01 (S6).</text>
+<text x="477.0" y="705.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="477.0" y="724.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Only the Users tile is part of</text>
+<text x="477.0" y="743.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">this story; Calendar, About</text>
+<text x="477.0" y="762.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">the club and Other are out of</text>
+<text x="477.0" y="781.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">scope.</text>
+</g>
+<g transform="rotate(-1.5 1230.0 320.0)">
+<rect x="1115" y="270" width="230" height="100" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="1127.0" y="296.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">If the club already has users</text>
+<text x="1127.0" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">(settings file), Add your</text>
+<text x="1127.0" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">first users opens S4 directly</text>
+<text x="1127.0" y="353.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">instead of S2.</text>
+</g>
+<g transform="rotate(-1.5 1880.0 310.5)">
+<rect x="1765" y="270" width="230" height="81" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="1777.0" y="296.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Shown when the club has no</text>
+<text x="1777.0" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">users yet (first visit, set in</text>
+<text x="1777.0" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">the settings file).</text>
+</g>
+<g transform="rotate(-1.5 2530.0 424.5)">
+<rect x="2415" y="270" width="230" height="309" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="2427.0" y="296.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Opens with all fields empty</text>
+<text x="2427.0" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">and no role chosen (from S2 or</text>
+<text x="2427.0" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">S4).</text>
+<text x="2427.0" y="353.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="2427.0" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Group: an Athlete has exactly</text>
+<text x="2427.0" y="391.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">one group (radio); a Coach has</text>
+<text x="2427.0" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">one or more (checkboxes).</text>
+<text x="2427.0" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Disabled until a role is</text>
+<text x="2427.0" y="448.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">chosen.</text>
+<text x="2427.0" y="467.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="2427.0" y="486.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Here it is filled with valid</text>
+<text x="2427.0" y="505.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">data before Save user.</text>
+<text x="2427.0" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="2427.0" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Cancel: back to the previous</text>
+<text x="2427.0" y="562.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">list, nothing is added.</text>
+</g>
+<g transform="rotate(-1.5 3180.0 319.0)">
+<rect x="3065" y="250" width="230" height="138" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="3077.0" y="276.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">The list comes from a JSON</text>
+<text x="3077.0" y="295.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">file with 5 or more users.</text>
+<text x="3077.0" y="314.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="3077.0" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">After saving: "User added." at</text>
+<text x="3077.0" y="352.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">the top and the new user in</text>
+<text x="3077.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">the list.</text>
+</g>
+<g transform="rotate(-1.5 3840.0 329.5)">
+<rect x="3725" y="270" width="230" height="119" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="3737.0" y="296.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Opened by clicking a user in</text>
+<text x="3737.0" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">S4: full name, email, role,</text>
+<text x="3737.0" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">groups, date added.</text>
+<text x="3737.0" y="353.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="3737.0" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Back to users returns to S4.</text>
+</g>
+<g transform="rotate(-1.5 1880.0 1767.5)">
+<rect x="1765" y="1670" width="230" height="195" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="1777.0" y="1696.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Save user with empty first</text>
+<text x="1777.0" y="1715.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">name, empty last name, invalid</text>
+<text x="1777.0" y="1734.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">email and no role.</text>
+<text x="1777.0" y="1753.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="1777.0" y="1772.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Each error is under its field;</text>
+<text x="1777.0" y="1791.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">the owner stays on S3.</text>
+<text x="1777.0" y="1810.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="1777.0" y="1829.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Group stays disabled while no</text>
+<text x="1777.0" y="1848.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">role is chosen.</text>
+</g>
+<g transform="rotate(-1.5 2530.0 1777.0)">
+<rect x="2415" y="1670" width="230" height="214" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="2427.0" y="1696.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">E3: the email belongs to Marc</text>
+<text x="2427.0" y="1715.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Soler</text>
+<text x="2427.0" y="1734.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">(marc.soler@example.com);</text>
+<text x="2427.0" y="1753.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">upper and lower case count as</text>
+<text x="2427.0" y="1772.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">equal.</text>
+<text x="2427.0" y="1791.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="2427.0" y="1810.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">E7: a role is chosen but no</text>
+<text x="2427.0" y="1829.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">group.</text>
+<text x="2427.0" y="1848.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="2427.0" y="1867.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Nothing is added.</text>
+</g>
+<g transform="rotate(-1.5 3180.0 1829.5)">
+<rect x="3065" y="1770" width="230" height="119" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="3077.0" y="1796.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Save is set to fail in the</text>
+<text x="3077.0" y="1815.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">settings file.</text>
+<text x="3077.0" y="1834.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="3077.0" y="1853.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">The data stays on screen; Try</text>
+<text x="3077.0" y="1872.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">again repeats the save.</text>
+</g>
+<g transform="rotate(-1.5 3840.0 1729.5)">
+<rect x="3725" y="1670" width="230" height="119" fill="#fff2a0" filter="url(#shadow)"/>
+<text x="3737.0" y="1696.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">The user does not exist</text>
+<text x="3737.0" y="1715.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">(removed or wrong link).</text>
+<text x="3737.0" y="1734.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start"></text>
+<text x="3737.0" y="1753.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">Back to users returns to the</text>
+<text x="3737.0" y="1772.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#333" text-anchor="start">list.</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjOGQ2ODdiOS00ZDFmLTQzZGUtOWU2Yy00YWM2NzJhZWYxM2IAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKMGHdphwLdESy9ZRMIThtkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjMmIxMjYwNy04MDk0LTRkNDMtYmExZC1jOTZiMjdhNjNjNzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoMo8jtlJ+ob9I2sWhho420gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggWwf0MTgwBN0MjGRNjbPSVue9K/Og7hAcY0GxG9nFqz6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFgoHiPjkPIjQ2GJW/+lA5gAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMWgAlFGusdQ6ZpnI7wBlMdCRH67CX4nFF7ADPaqPl3BZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GerjZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM4ZDY4N2I5LTRkMWYtNDNkZS05ZTZjLTRhYzY3MmFlZjEzYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA4NmYxMzFiLTkyMmUtNDI3NC04YjFjLWM1ODdmMDc4YmJkZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBbB/QxODAE3QyMZE2Ns9JW570r86DuEBxjQbEb2cWrPqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggd06SaullLiMEWVNLgJMuVOq4+2NEpck4Hrozwyh4WZKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghjL9rq7TkgjZPCu5wucz6M/n3IuhAT7pA35iXYu9Ut90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHydP7W9AoB8O7/zDPbmTGOpKhpzfChFblOERObDPH1ZMooth4WjjoYwoP8lS4gdBWkL5ErjgBQnhHnAvO70qrE=</c2pa:manifest></metadata></svg>
