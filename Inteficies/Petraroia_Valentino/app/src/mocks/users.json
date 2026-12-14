@@ -1,0 +1,56 @@
+[
+  {
+    "id": "user-marc-soler",
+    "firstName": "Marc",
+    "lastName": "Soler",
+    "email": "marc.soler@example.com",
+    "role": "Coach",
+    "groups": ["Sprint", "Distance"],
+    "dateAdded": "2026-12-02"
+  },
+  {
+    "id": "user-anna-vidal",
+    "firstName": "Anna",
+    "lastName": "Vidal",
+    "email": "anna.vidal@example.com",
+    "role": "Athlete",
+    "groups": ["Jumps"],
+    "dateAdded": "2026-12-02"
+  },
+  {
+    "id": "user-jordi-pons",
+    "firstName": "Jordi",
+    "lastName": "Pons",
+    "email": "jordi.pons@example.com",
+    "role": "Athlete",
+    "groups": ["Sprint"],
+    "dateAdded": "2026-12-02"
+  },
+  {
+    "id": "user-marta-roig",
+    "firstName": "Marta",
+    "lastName": "Roig",
+    "email": "marta.roig@example.com",
+    "role": "Coach",
+    "groups": ["Throws"],
+    "dateAdded": "2026-12-02"
+  },
+  {
+    "id": "user-pau-ferrer",
+    "firstName": "Pau",
+    "lastName": "Ferrer",
+    "email": "pau.ferrer@example.com",
+    "role": "Athlete",
+    "groups": ["Distance"],
+    "dateAdded": "2026-12-02"
+  },
+  {
+    "id": "user-laura-martin",
+    "firstName": "Laura",
+    "lastName": "Martin",
+    "email": "laura.martin@example.com",
+    "role": "Coach",
+    "groups": ["Jumps", "Throws"],
+    "dateAdded": "2026-12-02"
+  }
+]

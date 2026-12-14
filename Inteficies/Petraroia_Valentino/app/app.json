@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Club Manager",
+    "slug": "club-manager-onboarding",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FEF7FF"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Club Manager uses your photos to add an optional club logo."
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "linkScenario": "valid",
+  "linkAgeHours": 1,
+  "sessionDurationMinutes": 90,
+  "apiDelayMs": 450,
+  "saveFails": false,
+  "startWithUsers": false,
+  "userSaveFails": false,
+  "userDetailMissing": false
+}

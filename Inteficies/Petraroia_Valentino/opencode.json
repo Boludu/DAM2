@@ -1,0 +1,17 @@
+{
+  "mcp": {
+    "servers": {
+      "figcraft": {
+        "type": "local",
+        "command": [
+          "figcraft-cli",
+          "mcp",
+          "--automation-read-root",
+          "C:\\Programación\\DAM2\\Inteficies\\Petraroia_Valentino",
+          "--automation-write-root",
+          "C:\\Programación\\DAM2\\Inteficies\\Petraroia_Valentino"
+        ]
+      }
+    }
+  }
+}

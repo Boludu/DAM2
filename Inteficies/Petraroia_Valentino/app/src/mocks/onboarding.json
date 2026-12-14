@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "firstName": "Pepe",
+    "email": "pepe@example.com",
+    "maskedEmail": "p****@example.com"
+  },
+  "club": {
+    "contactEmail": "club@example.com"
+  }
+}
